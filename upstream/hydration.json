@@ -1,0 +1,37 @@
+{
+  "repository": "Zettlr/Zettlr",
+  "items": [
+    {
+      "number": 6690,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 6686,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 6683,
+      "kind": "issues",
+      "complete": true
+    },
+    {
+      "number": 6691,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 6689,
+      "kind": "pull_requests",
+      "complete": true
+    },
+    {
+      "number": 6688,
+      "kind": "pull_requests",
+      "complete": true
+    }
+  ],
+  "errors": [],
+  "all_conversations_complete": false
+}

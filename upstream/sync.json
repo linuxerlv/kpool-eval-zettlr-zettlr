@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "Zettlr/Zettlr",
+  "fork_repository": "linuxerlv/kpool-eval-zettlr-zettlr",
+  "started_at": "2026-12-03T13:11:27.878802+00:00",
+  "cutoff": "2026-11-03T13:11:27.878802+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 528
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 61
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 66
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "develop",
+  "upstream_head": "7422b06fd7096682b1a60fb3b4ea13df7c76c238",
+  "issues": 497,
+  "pull_requests": 92,
+  "cursor": "2026-12-03T13:11:27.878802+00:00",
+  "finished_at": "2026-12-03T13:11:58.623024+00:00"
+}
