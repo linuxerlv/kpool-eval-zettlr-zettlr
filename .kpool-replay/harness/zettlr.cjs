@@ -1,6 +1,6 @@
-const path=require('node:path');
-const {bundle}=require('./bundle.cjs');
 (async()=>{
+const {default:path}=await import('node:path');
+const {default:{bundle}}=await import('./bundle.cjs');
 const src=process.env.GRADE_SOURCE;
 const {markdownToAST,extractASTNodes,makeIndexer}=await bundle(
   "export {markdownToAST,extractASTNodes} from './source/common/modules/markdown-utils/index.ts'; export {default as makeIndexer} from './source/app/service-providers/fsal/util/file-parser.ts';",
