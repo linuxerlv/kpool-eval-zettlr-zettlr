@@ -1,7 +1,7 @@
-const path=require('node:path');
-const Module=require('node:module');
-const esbuild=require('esbuild');
 async function bundle(contents,{aliases={},plugins=[]}={}) {
+ const {default:path}=await import('node:path');
+ const {default:Module}=await import('node:module');
+ const {default:esbuild}=await import('esbuild');
  const result=await esbuild.build({
   stdin:{contents,resolveDir:process.env.GRADE_SOURCE},
   bundle:true,platform:'node',target:'node24',format:'cjs',packages:'external',
