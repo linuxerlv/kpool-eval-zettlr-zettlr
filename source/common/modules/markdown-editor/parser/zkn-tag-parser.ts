@@ -14,12 +14,12 @@
 
 import { type InlineParser } from '@lezer/markdown'
 
-// Any character allowed before a tag
-const allowedCharsBefore = /^[ \t\n\(\{\[]$/
+// Any non-alphanumeric character allowed before a tag
+const allowedCharsBefore = /^[^\p{L}\p{N}]$/u
 
-// Tags start with one or two '#' followed by letters, numbers, emojis,
-// underscores, or hyphens
-const tagRE = /^##?[\p{L}\p{N}\p{Emoji}\uFE0F_-]+#?/u
+// Tags start with one or two '#' followed by letters, numbers, emojis, or
+// hyphens. Emphasis delimiters must not be part of the tag name.
+const tagRE = /^##?[\p{L}\p{N}\p{Emoji}\uFE0F-]+#?/u
 
 export const zknTagParser: InlineParser = {
   name: 'zkn-tags',
