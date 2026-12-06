@@ -19,7 +19,7 @@ const allowedCharsBefore = /^[^\p{L}\p{N}]$/u
 
 // Tags start with one or two '#' followed by letters, numbers, emojis, or
 // hyphens. Emphasis delimiters must not be part of the tag name.
-const tagRE = /^##?[\p{L}\p{N}\p{Emoji}\uFE0F-]+#?/u
+const tagRE = /^##?[\p{L}\p{N}\p{Extended_Pictographic}\uFE0F_-]*[\p{L}\p{N}\p{Extended_Pictographic}\uFE0F-]#?/u
 
 export const zknTagParser: InlineParser = {
   name: 'zkn-tags',
